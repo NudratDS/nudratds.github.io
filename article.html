@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles · Nudrat Abbas</title>
+<meta name="theme-color" content="#05364A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#05364A;--gold:#D4891A;--cream:#FBF4E8;--cream2:#F2E7D3;--muted:#4B6573}
+*{box-sizing:border-box;margin:0}
+body{background:var(--cream);color:var(--teal);font:18px/1.75 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50}
+header{background:var(--teal);padding:16px 24px}
+header a{color:var(--cream);text-decoration:none;font-weight:500}
+header a:hover{color:var(--gold)}
+main{max-width:720px;margin:0 auto;padding:48px 24px 80px}
+article{display:none;animation:in .6s ease both}
+article.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(20px)}}
+h1{font:700 clamp(2rem,5vw,2.8rem)/1.15 'Playfair Display',Georgia,serif;margin-bottom:10px}
+.dek{color:var(--muted);font-style:italic;margin-bottom:30px}
+h2{font:700 1.5rem/1.25 'Playfair Display',Georgia,serif;margin:38px 0 10px;padding-left:14px;border-left:5px solid var(--gold)}
+p{margin-bottom:16px}
+ul{margin:0 0 18px;padding-left:22px}li{margin-bottom:6px}
+.by{margin-top:44px;padding:22px;background:var(--cream2);border-left:5px solid var(--gold);font-size:.95rem}
+.by b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.1rem}
+.back{display:inline-block;margin-top:36px;background:var(--teal);color:var(--cream);padding:12px 22px;border-radius:4px;text-decoration:none;font-weight:500}
+.back:hover{background:#0A4A62}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><a href="index.html#articles">← Back to Nudrat Abbas</a></header>
+<main>
+
+<article id="kaggle-datasets">
+<h1>How to Build Kaggle Datasets That Data Scientists Actually Want to Use</h1>
+<p class="dek">A practical guide to dataset research, development, documentation and community engagement.</p>
+<p>Creating a dataset and getting people to actually use it are two different things. Uploading and describing a dataset does not mean data scientists will discover it or build notebooks around it. Successful dataset development starts long before the upload.</p>
+<h2>1. Research before you build</h2>
+<p>Explore what Kagglers are working on: which categories get attention, which topics are trending, what problems analysts are trying to solve, and which new technologies need suitable data. Look beyond Kaggle too. X, Reddit and Discord show what people are discussing and struggling with. When RAG gained attention, for example, datasets supporting retrieval, document processing and evaluation became relevant. Identify a genuine learning opportunity before building.</p>
+<h2>2. Choose a niche with potential</h2>
+<p>Look for three things:</p>
+<ul><li><b>Low barrier to entry:</b> beginners can start without a complicated setup.</li><li><b>Strong storytelling potential:</b> users can find patterns and explore real-world problems.</li><li><b>A clear modeling objective:</b> users can build meaningful projects around it.</li></ul>
+<p>Healthcare data suits this well: patient segmentation, clinical risk prediction, analytics and visualization.</p>
+<h2>3. Synthetic or real-world data?</h2>
+<p><b>Synthetic data</b> helps when you need specific structures and constraints. Pay attention to realistic value ranges and relationships between variables. Random numbers are not enough; the data needs a meaningful structure and a clear purpose.</p>
+<p><b>Real-world data</b> can come from authorized APIs, web scraping where the source’s terms permit it, manual structured entry, and public research or institutional datasets. In healthcare, patient privacy, sensitive information and data permissions need particular care. The goal is not a large dataset but a useful one.</p>
+<h2>4. Make it clear and useful</h2>
+<ul><li><b>Title:</b> describe exactly what the dataset contains. Avoid creative names that hide its purpose.</li><li><b>Subtitle:</b> say what makes it interesting and what users can build.</li><li><b>Description:</b> explain what it is, what problem it relates to, what it contains, what models or analyses apply, and what projects people can create. Give people a reason to work with your data.</li><li><b>Tags:</b> use tags that reflect the real subject, domain and audience, not random popular keywords.</li></ul>
+<h2>5. Give users a starting point</h2>
+<p>Add a starter notebook showing how to load the data, inspect its structure and columns, find missing values, and begin with exploratory analysis, visualization or modeling. Where it helps, offer a separate ML-ready version with clearly documented transformations, and keep the original available.</p>
+<h2>6. Encourage community engagement</h2>
+<p>Uploading is not the end. Start a discussion that invites participation: which model would you build, what patterns can you find, what features would make this more useful? Share your work on LinkedIn, X, Facebook and Instagram, perhaps with a short video on what you created and why. Engagement is never guaranteed, so the quality and usefulness of the dataset must stay the priority.</p>
+<h2>7. Keep improving</h2>
+<p>Dataset development means understanding a problem, researching the information, designing meaningful variables and checking data quality. Study existing datasets and community discussions. Don’t build a dataset just because a topic is popular. Think about the person who will download it: will they understand it, work with it and build something meaningful?</p>
+<h2>Final thoughts</h2>
+<p>A good Kaggle dataset is not defined by size. Its value comes from the problem it addresses, the quality of its structure, the clarity of its documentation and the opportunities it creates for others. Publishing a dataset is easy. Creating one people find useful takes far more thought.</p>
+<div class="by"><b>Nudrat Abbas</b>Healthcare AI Researcher | Kaggle Datasets Grandmaster #4 Globally | HIPAA Certified<br>I develop custom medical datasets and explore how meaningful data can support machine learning, research and healthcare AI.</div>
+<a class="back" href="index.html#articles">← Back to the website</a>
+</article>
+
+<article id="healthcare-ai">
+<h1>Building Healthcare AI That Doctors and Patients Can Trust</h1>
+<p class="dek">From understanding clinical problems to developing reliable, production-ready artificial intelligence.</p>
+<p>In healthcare, a model’s performance cannot be judged by accuracy alone. An incorrect prediction or unreliable output can affect clinical decisions and patient care. Building healthcare AI takes more than programming and machine learning: it takes an understanding of medical data, clinical workflows, research methods, patient privacy and the limits of AI.</p>
+<p><b>My approach: I use human intelligence to build artificial intelligence for healthcare, creating production-ready AI that doctors and patients can trust.</b></p>
+<h2>1. Understand the clinical problem first</h2>
+<p>A common mistake is starting with a technology instead of a problem. Not every problem needs a large language model, deep learning or automation. Ask what actually exists to be solved: patients at higher risk of readmission, likely no-shows, extracting information from clinical notes, or finding relevant information in large collections of medical documents. Each needs a different approach, and understanding the clinical context shows what the AI should do, what data it needs, and where humans remain essential.</p>
+<h2>2. Build on reliable medical data</h2>
+<p>Healthcare data often has missing values, inconsistent formats, duplicates and complex relationships between variables. I work to:</p>
+<ul><li>understand the meaning of each variable</li><li>find missing values and inconsistencies</li><li>check values fall within realistic clinical ranges</li><li>consider privacy and sensitive patient information</li><li>prepare data for the intended model</li></ul>
+<p>Standards such as FHIR, HL7, ICD and SNOMED CT matter for exchanging and representing healthcare information. Synthetic data can help when real patient data is unavailable, but it should not be assumed to represent real patient populations, and its limitations must be understood.</p>
+<h2>3. Choose the right AI approach</h2>
+<ul><li><b>Traditional machine learning</b> (logistic regression, random forest, XGBoost) for structured prediction and classification.</li><li><b>Predictive analytics</b> for outcomes such as readmission risk or no-show probability.</li><li><b>Clinical NLP</b> to process unstructured medical text.</li><li><b>Healthcare LLMs</b> for information retrieval and document processing, with their limits and safety needs addressed.</li><li><b>RAG</b> to connect language models to external knowledge sources so answers draw on supporting information.</li></ul>
+<p>The point is not the most advanced technology, but the right one for the problem.</p>
+<h2>4. What makes healthcare AI production-ready?</h2>
+<p>A model that works in a notebook is not automatically ready for a clinical environment. Consider:</p>
+<ul><li><b>Data validation:</b> is incoming data consistent with what the model expects?</li><li><b>Model evaluation:</b> look beyond accuracy to sensitivity, specificity, precision, recall and AUROC.</li><li><b>Data leakage:</b> is future or target information influencing training?</li><li><b>Generalizability:</b> does it hold across patient populations and settings?</li><li><b>Interpretability:</b> can users understand what drives an output?</li><li><b>Privacy and security:</b> is sensitive information handled properly?</li><li><b>Monitoring:</b> can data and performance changes be spotted after deployment?</li><li><b>Human oversight:</b> are the boundaries between AI and professional judgment clear?</li></ul>
+<p>These belong in development from the start, not at the last minute.</p>
+<h2>5. Support clinicians, don’t replace their judgment</h2>
+<p>AI can help process information and identify patterns, but a prediction should not automatically become a clinical decision. Clinicians bring context, experience and knowledge of the individual patient. Responsible healthcare AI has human oversight, clear limits and a defined role in the workflow.</p>
+<h2>6. Five stages of trustworthy healthcare AI</h2>
+<ul><li><b>Understand:</b> find the real clinical problem and who it affects.</li><li><b>Research:</b> study evidence, existing solutions, gaps and standards.</li><li><b>Engineer:</b> build suitable datasets, pipelines and models.</li><li><b>Validate:</b> test performance, reliability, limits and bias.</li><li><b>Deploy responsibly:</b> plan for integration, privacy, monitoring and oversight.</li></ul>
+<h2>Final thoughts</h2>
+<p>The future of healthcare AI should be measured by whether it solves meaningful problems, works reliably, respects patient privacy and gives real value to professionals and patients. In healthcare, building an intelligent model is only part of the job. <b>Building something people can trust is the real responsibility.</b></p>
+<div class="by"><b>Nudrat Abbas</b>Healthcare AI Researcher | Kaggle Datasets Grandmaster #4 Globally | HIPAA Certified<br>I use human intelligence to build artificial intelligence for healthcare, creating production-ready AI that doctors and patients can trust.</div>
+<a class="back" href="index.html#articles">← Back to the website</a>
+</article>
+
+</main>
+<script>
+const arts=[...document.querySelectorAll("article")];
+function show(){const id=location.hash.slice(1);const a=arts.find(x=>x.id===id)||arts[0];
+arts.forEach(x=>x.classList.toggle("on",x===a));document.title=a.querySelector("h1").textContent+" · Nudrat Abbas";scrollTo(0,0)}
+addEventListener("hashchange",show);show();
+addEventListener("scroll",()=>{const h=document.documentElement;document.getElementById("bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+</script>
+</body>
+</html>
