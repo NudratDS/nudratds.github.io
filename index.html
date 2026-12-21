@@ -262,9 +262,9 @@ const DS=[
 ["Heart Failure Readmission & SDoH Dataset","Readmission risk alongside social determinants of health.","https://www.kaggle.com/datasets/nudratabbas/heart-failure-readmission-and-sdoh-dataset",["Readmission","SDoH","Risk"]],
 ["DenialIQ: 120K Medical Claims","Claims with X12 denial codes for denial analysis and RCM modelling.","https://www.kaggle.com/datasets/nudratabbas/denialiq-120k-medical-claims-x12-denial-codes",["120K claims","X12","Denials"]]];
 const YT=[
-["Healthcare AI lesson","Watch on YouTube","https://youtu.be/EB5N973wwq0"],
-["Healthcare AI playlist","Watch the full series","https://youtube.com/playlist?list=PLNv3IzOYLiwM"],
-["Healthcare AI lesson","Watch on YouTube","https://youtu.be/aWEoxCeW2kQ"]];
+["Why Did Pakistan Receive $6.6 Million from the GATES Foundation?","Watch on YouTube","https://www.youtube.com/watch?v=aWEoxCeW2kQ"],
+["The BILLION-DOLLAR Industry You Don’t Know (2027 Roadmap)","Watch on YouTube","https://youtu.be/EB5N973wwq0"],
+["What Is a Research Paper? It's NOT Just for PhDs","Watch the playlist","https://youtube.com/playlist?list=PLNv3IzOYLiwM"]];
 const TESTI=[
 ["Sadia Javed","Research Collaborator","Nudrat conducted thoughtful research on Lahore’s smog and children’s health, bringing practical school-based solutions and valuable public health insights."],
 ["Muhammad Irfan","PhD Researcher | Professor","Nudrat assisted me with research data collection and cleaning. Her dedication, cooperation, and attention to detail were truly appreciated."],
@@ -295,7 +295,7 @@ $("#svc").innerHTML=SERVICES.map(([t,d],i)=>`<button class="s rv d${i%3}" aria-e
 $("#svc").addEventListener("click",e=>{const b=e.target.closest(".s");if(b)b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!=="true")});
 $("#cases").innerHTML=CASES.map((c,i)=>`<article class="case rv d${i}"><small>${esc(c.tag)}</small><h3>${esc(c.t)}</h3><p>${esc(c.p)}</p><ul>${c.l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`).join("");
 $("#ds").innerHTML=DS.map(([t,d,u,c],i)=>`<a class="fc rv d${i}" ${ext(u)}><div class="cv"><div><small>KAGGLE DATASET</small><h3>${esc(t)}</h3></div><div class="tiles">${c.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div><div class="bd"><p>${esc(d)}</p><span class="btn"><i></i>View on Kaggle</span></div></a>`).join("");
-$("#yt").innerHTML=YT.map(([t,d,u],i)=>`<a class="fc rv d${i}" ${ext(u)}><div class="cv"><div style="display:flex;justify-content:space-between;align-items:center;gap:14px"><div><small>YOUTUBE · LESSON</small><h3>${esc(t)}</h3></div><span class="play"></span></div><div class="prog"><i></i></div></div><div class="bd"><p>${esc(d)}</p><span class="btn gold"><i></i>Watch now</span></div></a>`).join("");
+$("#yt").innerHTML=YT.map(([t,d,u],i)=>`<a class="fc rv d${i}" ${ext(u)}><div class="cv"><div style="display:flex;justify-content:space-between;align-items:center;gap:14px"><div><small>YOUTUBE</small><h3>${esc(t)}</h3></div><span class="play"></span></div><div class="prog"><i></i></div></div><div class="bd"><p>${esc(d)}</p><span class="btn gold"><i></i>Watch now</span></div></a>`).join("");
 
 /* coverflow */
 const cf=$("#cf"),dots=$("#dots");let cur=0;const n=TESTI.length;
